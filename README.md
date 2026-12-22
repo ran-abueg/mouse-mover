@@ -21,6 +21,8 @@ Loggy3 may use its own idle detection, so mouse movement cannot guarantee its ac
 
 Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1`.
 
+The build embeds the custom pointer icon from `assets\mouse-mover.ico`; the same icon appears on the app window. Artwork and regeneration instructions are in [assets/README.md](assets/README.md).
+
 ## Check
 
 From PowerShell, run:

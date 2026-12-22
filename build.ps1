@@ -8,6 +8,7 @@ if (-not (Test-Path -LiteralPath $compiler)) {
 }
 $outputPath = Join-Path $PSScriptRoot 'MouseMover.exe'
 $sourcePath = Join-Path $PSScriptRoot 'MouseMover.cs'
-& $compiler /nologo /target:winexe /optimize+ /platform:anycpu "/out:$outputPath" /reference:System.Windows.Forms.dll /reference:System.Drawing.dll $sourcePath
+$iconPath = Join-Path $PSScriptRoot 'assets\mouse-mover.ico'
+& $compiler /nologo /target:winexe /optimize+ /platform:anycpu "/out:$outputPath" "/win32icon:$iconPath" /reference:System.Windows.Forms.dll /reference:System.Drawing.dll $sourcePath
 if ($LASTEXITCODE -ne 0) { throw 'Build failed.' }
 Write-Host "Built $outputPath"

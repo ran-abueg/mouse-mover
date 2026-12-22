@@ -54,6 +54,7 @@ internal sealed class MoverForm : Form
     internal MoverForm()
     {
         Text = "Mouse Mover";
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         ClientSize = new Size(430, 465);
         AutoScaleMode = AutoScaleMode.Dpi;
         FormBorderStyle = FormBorderStyle.FixedSingle;
